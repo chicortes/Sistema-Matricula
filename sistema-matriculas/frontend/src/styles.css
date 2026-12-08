@@ -1,0 +1,92 @@
+:root {
+  --azul: #007ec6;
+  --azul-escuro: #005f94;
+  --fundo: #f4f6f8;
+  --texto: #1d2733;
+  --borda: #d6dde5;
+  --erro: #b3261e;
+  --sucesso: #1b7f3b;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: var(--azul);
+  color: #fff;
+}
+
+.topo span { display: flex; gap: 12px; align-items: center; }
+
+main {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 0 16px;
+  display: grid;
+  gap: 16px;
+}
+
+.cartao {
+  background: #fff;
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+
+.cartao h2 { margin-top: 0; font-size: 1.1rem; }
+
+.login { max-width: 380px; margin: 64px auto; }
+
+.login form, .grade { display: grid; gap: 12px; }
+
+.grade { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); align-items: end; }
+
+.acoes { grid-column: 1 / -1; }
+
+label { display: grid; gap: 4px; font-size: 0.9rem; }
+
+input, select {
+  padding: 8px 10px;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  font: inherit;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: var(--azul);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) { background: var(--azul-escuro); }
+button:disabled { background: #9aa5b1; cursor: not-allowed; }
+
+button.secundario {
+  background: transparent;
+  color: var(--azul);
+  border: 1px solid var(--azul);
+  margin-left: 8px;
+}
+
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--borda); }
+
+.lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.lista li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+.erro { color: var(--erro); }
+.aviso { color: var(--sucesso); }
+.ajuda { color: #5b6876; font-size: 0.85rem; }
+.centro { text-align: center; margin-top: 48px; }
